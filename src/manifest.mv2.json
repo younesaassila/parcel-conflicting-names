@@ -1,0 +1,12 @@
+{
+  "manifest_version": 2,
+  "name": "Parcel Conflicting Names",
+  "version": "1.0.0",
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "options_ui": {
+    "page": "./options.html"
+  },
+  "web_accessible_resources": ["./installed.html"]
+}

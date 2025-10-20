@@ -1,0 +1,20 @@
+{
+  "name": "parcel-conflicting-names",
+  "version": "1.0.0",
+  "description": "Bundles must have unique names.",
+  "scripts": {
+    "prebuild:mv2": "shx cp src/manifest.mv2.json src/manifest.json",
+    "prebuild:mv3": "shx cp src/manifest.mv3.json src/manifest.json",
+    "build:mv2": "parcel build src/manifest.json",
+    "build:mv3": "parcel build src/manifest.json"
+  },
+  "keywords": [],
+  "author": "Younes Aassila <contact@aassila.com> (https://younesaassila.com/)",
+  "license": "CC0-1.0",
+  "private": true,
+  "devDependencies": {
+    "@parcel/config-webextension": "^2.16.0",
+    "parcel": "^2.16.0",
+    "shx": "^0.4.0"
+  }
+}
